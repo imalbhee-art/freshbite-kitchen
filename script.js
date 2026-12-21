@@ -57,7 +57,8 @@ const recipeImages = {
   "art-salad": "chickpea-salad.jpg",
   "art-banana": "banana-pancakes.jpg",
   "art-yogurt": "yoget.jpg",
-  "art-rice": "vegetable-soup.jpg"
+  "art-rice": "vegetable-soup.jpg",
+  "art-egg": "egg-curry.jpg"
 };
 const recipeGrid = document.getElementById("recipeGrid");
 const searchInput = document.getElementById("searchInput");

@@ -52,12 +52,12 @@ const recipes = [
 let currentLanguage = "en";
 let currentFilter = "all";
 const recipeImages = {
-  "art-oats": "images/overnight-oats.jpg",
-  "art-smoothie": "images/banana-smoothie.jpg",
-  "art-salad": "images/chickpea-salad.jpg",
-  "art-banana": "images/banana-pancakes.jpg",
-  "art-yogurt": "images/banana-smoothie.jpg",
-  "art-rice": "images/vegetable-soup.jpg"
+ "art-oats": "overnight-oats.jpg",
+  "art-smoothie": "banana-smoothie.jpg",
+  "art-salad": "chickpea-salad.jpg",
+  "art-banana": "banana-pancakes.jpg",
+  "art-yogurt": "banana-smoothie.jpg",
+  "art-rice": "vegetable-soup.jpg"
 };
 const recipeGrid = document.getElementById("recipeGrid");
 const searchInput = document.getElementById("searchInput");

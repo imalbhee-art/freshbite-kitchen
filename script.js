@@ -56,7 +56,7 @@ const recipeImages = {
   "art-smoothie": "banana-smoothie.jpg",
   "art-salad": "chickpea-salad.jpg",
   "art-banana": "banana-pancakes.jpg",
-  "art-yogurt": "banana-smoothie.jpg",
+  "art-yogurt": "yogat.jpg",
   "art-rice": "vegetable-soup.jpg"
 };
 const recipeGrid = document.getElementById("recipeGrid");

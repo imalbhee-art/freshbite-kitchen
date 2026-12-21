@@ -100,7 +100,9 @@ function renderRecipes(){
 }
 function openRecipe(id){
   const r=recipes.find(x=>x.id===id); if(!r)return;
-  document.getElementById("modalVisual").innerHTML=`<img src="${recipeImages[r.art] || "images/vegetable-soup.jpg"}" alt="${escapeHTML(t(r.title))}">`;
+  document.getElementById("modalVisual").innerHTML=`
+<img src="${recipeImages[r.art] || "vegetable-soup.jpg"}" alt="${escapeHTML(t(r.title))}" loading="lazy">
+ alt="${escapeHTML(t(r.title))}">`;
   document.getElementById("modalVisual").className="modal-visual "+r.art;
   document.getElementById("modalCategory").textContent=t(r.categoryLabel).toLocaleUpperCase();
   document.getElementById("modalTitle").textContent=t(r.title);

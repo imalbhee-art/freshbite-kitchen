@@ -47,6 +47,69 @@ const recipes = [
     steps:{en:["Place the cooked rice in a serving bowl.","Arrange the dhal or beans and cooked vegetables beside the rice.","Add cucumber and finish with a little lime juice and pepper."],si:["පිසූ බත් පිළිගන්වන බඳුනකට දමන්න.","බත් අසලින් පරිප්පු හෝ බෝංචි සහ පිසූ එළවළු තබන්න.","පිපිඤ්ඤා එක් කර දෙහි යුෂ සහ ගම්මිරිස් ස්වල්පයකින් රස ගන්වන්න."]},
     tip:{en:"*Time assumes the rice, dhal and vegetables are already cooked. Adjust portions to your appetite and needs.",si:"*මෙම කාලය බත්, පරිප්පු සහ එළවළු කලින් පිස තිබේ යැයි සලකයි. ඔබේ අවශ්‍යතාවට අනුව ප්‍රමාණ සකස් කරන්න."}
   }
+
+  ,
+  {
+    id:"healthy-chicken-salad",
+    category:"lunch",
+    categoryLabel:{en:"Lunch",si:"දිවා ආහාරය"},
+    title:{en:"Healthy Chicken Salad",si:"සෞඛ්‍යමත් චිකන් සලාදය"},
+    emoji:"🥗",
+    art:"art-chicken-salad",
+    description:{
+      en:"A fresh and nutritious salad with grilled chicken and colourful vegetables.",
+      si:"ග්‍රිල් කළ කුකුළු මස් සහ වර්ණවත් එළවළු එක් කළ නැවුම් හා පෝෂ්‍යදායී සලාදයක්."
+    },
+    time:"25 min",
+    servings:{en:"2 servings",si:"දෙදෙනෙකුට"},
+    level:{en:"Easy",si:"පහසු"},
+    ingredients:{
+      en:[
+        "200 g chicken breast",
+        "1 cup lettuce",
+        "10 cherry tomatoes",
+        "½ cucumber",
+        "¼ red onion",
+        "½ avocado",
+        "1 tablespoon olive oil",
+        "1 tablespoon lemon juice",
+        "Salt and black pepper to taste"
+      ],
+      si:[
+        "කුකුළු මස් පියයුරු 200 g",
+        "සලාද කොළ කෝප්ප 1ක්",
+        "චෙරි තක්කාලි 10ක්",
+        "පිපිඤ්ඤා ගෙඩි ½ක්",
+        "රතු ලූනු ¼ක්",
+        "අලිගැටපේර ½ක්",
+        "ඔලිව් තෙල් මේස හැඳි 1ක්",
+        "ලෙමන් යුෂ මේස හැඳි 1ක්",
+        "රස අනුව ලුණු සහ කළු ගම්මිරිස්"
+      ]
+    },
+    steps:{
+      en:[
+        "Season the chicken with salt, pepper and a little olive oil.",
+        "Cook the chicken thoroughly in a pan until fully cooked and golden. Let it rest, then slice.",
+        "Wash and chop the lettuce, tomatoes, cucumber and onion.",
+        "Add all the vegetables and avocado to a large bowl.",
+        "Mix lemon juice and olive oil, then pour over the salad.",
+        "Add the sliced chicken, toss gently and serve fresh."
+      ],
+      si:[
+        "කුකුළු මස්වලට ලුණු, ගම්මිරිස් සහ ඔලිව් තෙල් ස්වල්පයක් එක් කර රස ගන්වන්න.",
+        "කුකුළු මස් සම්පූර්ණයෙන්ම පිසෙන තෙක් පෑන් එකක හොඳින් පිස ගන්න. පසුව පෙති කපාගන්න.",
+        "සලාද කොළ, තක්කාලි, පිපිඤ්ඤා සහ ලූනු සෝදා කපාගන්න.",
+        "සියලුම එළවළු සහ අලිගැටපේර විශාල බඳුනකට දමන්න.",
+        "ලෙමන් යුෂ සහ ඔලිව් තෙල් මිශ්‍ර කර සලාදයට එක් කරන්න.",
+        "කපාගත් කුකුළු මස් එක් කර මෘදුව කලවම් කර නැවුම්ව පිළිගන්වන්න."
+      ]
+    },
+    tip:{
+      en:"Serve immediately for the best freshness. Keep leftovers refrigerated.",
+      si:"වඩාත් නැවුම් රසයක් සඳහා සකස් කළ වහාම පිළිගන්වන්න. ඉතිරි කොටස් ශීතකරණයේ තබන්න."
+    }
+  }
 ];
 
 let currentLanguage = "en";

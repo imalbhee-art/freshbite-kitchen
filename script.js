@@ -49,6 +49,7 @@ const recipes = [
   },
   {
     id:"healthy-chicken-salad",
+    art:"art-chicken-salad",
     category:"lunch",
     categoryLabel:{en:"Lunch",si:"දිවා ආහාරය"},
     title:{en:"Healthy Chicken Salad",si:"සෞඛ්‍යමත් චිකන් සලාදය"},

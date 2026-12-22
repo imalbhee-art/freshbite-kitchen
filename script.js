@@ -46,9 +46,7 @@ const recipes = [
     ingredients:{en:["1 cup cooked rice","½ cup cooked dhal or beans","½ cup cooked seasonal vegetables","¼ cucumber, sliced","Lime juice and pepper to taste"],si:["පිසූ බත් කෝප්ප 1ක්","පිසූ පරිප්පු හෝ බෝංචි කෝප්ප ½","පිසූ කාලයට ගැළපෙන එළවළු කෝප්ප ½","පිපිඤ්ඤා ¼ක්, පෙති කපා","රස අනුව දෙහි යුෂ සහ ගම්මිරිස්"]},
     steps:{en:["Place the cooked rice in a serving bowl.","Arrange the dhal or beans and cooked vegetables beside the rice.","Add cucumber and finish with a little lime juice and pepper."],si:["පිසූ බත් පිළිගන්වන බඳුනකට දමන්න.","බත් අසලින් පරිප්පු හෝ බෝංචි සහ පිසූ එළවළු තබන්න.","පිපිඤ්ඤා එක් කර දෙහි යුෂ සහ ගම්මිරිස් ස්වල්පයකින් රස ගන්වන්න."]},
     tip:{en:"*Time assumes the rice, dhal and vegetables are already cooked. Adjust portions to your appetite and needs.",si:"*මෙම කාලය බත්, පරිප්පු සහ එළවළු කලින් පිස තිබේ යැයි සලකයි. ඔබේ අවශ්‍යතාවට අනුව ප්‍රමාණ සකස් කරන්න."}
-  }
-
-  ,
+  },
   {
     id:"healthy-chicken-salad",
     category:"lunch",

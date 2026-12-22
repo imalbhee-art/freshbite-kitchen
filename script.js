@@ -121,6 +121,7 @@ const recipeImages = {
   "art-banana": "banana-pancakes.jpg",
   "art-yogurt": "yoget.jpg",
   "art-rice": "vegetable-soup.jpg",
+  "art-chicken-salad": "healthy-chicken-salad.jpg"
 };
 const recipeGrid = document.getElementById("recipeGrid");
 const searchInput = document.getElementById("searchInput");
